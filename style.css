@@ -1,0 +1,249 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Barra de Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #00bfa5;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00bfa5;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #00bfa5;
+}
+
+/* Seção Principal (Hero) */
+.hero-section {
+    padding: 80px 50px;
+    display: flex;
+    justify-content: center;
+    background-color: #1a1a1a;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.subtitulo-formador {
+    color: #00bfa5;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* Botão Estudar */
+.btn-estudar {
+    background-color: #00bfa5;
+    color: #ffffff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-estudar:hover {
+    background-color: #00897b;
+}
+
+/* Foto do Formador Redonda */
+.hero-profile {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    object-fit: cover;
+}
+
+/* Seção de Módulos */
+.modules-section {
+    padding: 60px 50px;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.modules-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.modules-header p {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+/* Abas */
+.tab-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background-color: #00bfa5;
+    border-color: #00bfa5;
+}
+
+/* Cartão do Módulo */
+.module-card {
+    background-color: #1a1a1a;
+    border-left: 5px solid #00bfa5;
+    padding: 30px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.module-card h3 {
+    margin-bottom: 15px;
+}
+
+.module-card p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.btn-abrir {
+    color: #00bfa5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #121212;
+    color: #666;
+    font-size: 14px;
+    border-top: 1px solid #222;
+}
+/* ========================================================
+   RESPONSIVIDADE: AJUSTES PARA ECRÃS DE TELEMÓVEL
+   ======================================================== */
+@media (max-width: 768px) {
+    /* Ajusta a barra de navegação para não quebrar o texto */
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links li a {
+        margin-left: 0;
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    /* Coloca o texto em cima e a foto em baixo (ou vice-versa) */
+    .hero-section {
+        padding: 40px 20px;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse; /* Foto fica no topo e texto por baixo */
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-text {
+        padding-right: 0;
+    }
+
+    .hero-text h1 {
+        font-size: 28px; /* Diminui um pouco o tamanho da letra no telemóvel */
+    }
+
+    /* Ajusta o tamanho da imagem para caber perfeitamente no ecrã */
+    .profile-img {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* Ajusta os botões dos módulos */
+    .tab-container {
+        flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+        width: 45%; /* Ficam dois botões por linha no telemóvel */
+        font-size: 14px;
+    }
+}
+
